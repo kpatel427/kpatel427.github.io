@@ -192,7 +192,7 @@
 
     <section class="metrics" aria-label="At a glance">
       <div><span class="m-n">100M+</span><span class="m-l">unique variants, one queryable store</span></div>
-      <div><span class="m-n">~20k</span><span class="m-l">genomes and exomes, one harmonized pipeline</span></div>
+      <div><span class="m-n">20k+</span><span class="m-l">genomes and exomes, one harmonized pipeline</span></div>
       <div><span class="m-n">TBs</span><span class="m-l">of variants scanned in seconds</span></div>
     </section>
 
@@ -209,7 +209,7 @@
         <li>
           <p class="when">2024 to present</p>
           <p class="title">Harmonized WGS and WES pipeline</p>
-          <p class="desc">Helped lead the organization’s effort to process about 10,000 genomes and 10,000 exomes through one consistent DRAGEN workflow on Illumina’s BioInsight Platform Core.</p>
+          <p class="desc">Helped lead the organization’s effort to process 10,000+ genomes and 10,000+ exomes through one consistent DRAGEN workflow on Illumina’s BioInsight Platform Core.</p>
           <p class="stack">DRAGEN · Illumina BioInsight · WGS · WES</p>
         </li>
         <li>
@@ -226,22 +226,16 @@
         </li>
         <li class="merge"><span>merged from the research branch</span></li>
         <li>
-          <p class="when">2023</p>
-          <p class="title">ROGUE · RNA-seq analysis app</p>
-          <p class="desc">An R Shiny app that lets biologists run RNA-seq analysis and biomarker discovery without writing code. Published in BMC Bioinformatics.</p>
-          <p class="stack">R · Shiny · DESeq2 · edgeR</p>
+          <p class="when">2018 to 2024</p>
+          <p class="title">Interactive expression apps</p>
+          <p class="desc">Built R Shiny dashboards and apps with a point-and-click interface, so researchers can explore transcriptomic quantification data and visualize gene expression without writing code.</p>
+          <p class="stack">R · Shiny · plotly · ggplot2</p>
         </li>
-        <li>
+        <li class="root">
           <p class="when">2018 to 2024</p>
           <p class="title">Pipelines on HPC</p>
           <p class="desc">Containerized the lab’s genomics pipelines and parallelized them across a high-performance cluster to process large sample cohorts.</p>
-          <p class="stack">Docker · Snakemake · Bash · Python · Perl</p>
-        </li>
-        <li class="root">
-          <p class="when">2018</p>
-          <p class="title">CDC PulseNet QC</p>
-          <p class="desc">Added quality-control metrics to the national pipeline that subtypes foodborne pathogens submitted by labs in all 50 states.</p>
-          <p class="stack">Python · Perl · Bash · Kraken</p>
+          <p class="stack">Docker · Snakemake · Bash · Python</p>
         </li>
       </ol>
     </section>
@@ -249,10 +243,13 @@
     <section class="block" aria-labelledby="e-stack">
       <h3 id="e-stack" class="label"><span>02</span> Stack</h3>
       <dl class="methods">
-        <div><dt>Cloud</dt><dd>GCP (BigQuery, GKE, GCS, Artifact Registry), AWS (HealthOmics, S3, Athena, ECR), Illumina BioInsight</dd></div>
-        <div><dt>Workflows</dt><dd>WDL, Nextflow, Argo Workflows, DRAGEN, Snakemake</dd></div>
-        <div><dt>Infrastructure</dt><dd>Terraform, Kubernetes, Docker, IAM and tiered access</dd></div>
-        <div><dt>Practice</dt><dd>SQL, Python, R, Bash · git, GitHub Actions for scheduled jobs, code review, provenance</dd></div>
+        <div><dt>Languages</dt><dd>Python, SQL, R, Bash</dd></div>
+        <div><dt>Cloud</dt><dd>GCP: BigQuery, GKE, Cloud Storage, Artifact Registry<br>AWS: HealthOmics, S3, Athena, ECR<br>Illumina BioInsight Platform Core</dd></div>
+        <div><dt>Workflows</dt><dd>WDL, Nextflow, Argo Workflows, Snakemake, DRAGEN</dd></div>
+        <div><dt>Infrastructure</dt><dd>Terraform (infrastructure as code), Kubernetes, Docker, container registries</dd></div>
+        <div><dt>Genomic data</dt><dd>WGS/WES, VCF/gVCF, Parquet, VEP, gnomAD, GATK, bcftools, variant data modeling</dd></div>
+        <div><dt>Governance</dt><dd>IAM roles and policies, tiered access, data provenance, QC standards and dataset certification</dd></div>
+        <div><dt>Practice</dt><dd>git, GitHub Actions (CI/CD, scheduled jobs), code review, documentation, R Shiny dashboards</dd></div>
       </dl>
     </section>
 
